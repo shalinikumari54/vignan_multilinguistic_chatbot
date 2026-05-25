@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build folders
+dist/
+build/
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# React
+.next/
+out/
+
+# Vite
+vite.svg
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+tmp/
+temp/
+
+# Package lock files (optional — keep if collaborating)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
